@@ -1,0 +1,7 @@
+﻿torch
+torchvision
+timm
+numpy
+scikit-learn
+pillow
+huggingface_hub
