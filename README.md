@@ -22,3 +22,8 @@ weights/UniCAS.pth (~1.2 GB) and data/ are excluded from Git due to GitHub's 100
     python scripts/download_sipakmed.py
     python scripts/extract_herlev_features.py
     python scripts/extract_sipakmed_features.py
+    
+## Google Collab
+   !git clone https://github.com/davisjjohney/cervical-unicas.git
+   %cd cervical-unicas
+   !python scripts/run_base_paper_only.py
